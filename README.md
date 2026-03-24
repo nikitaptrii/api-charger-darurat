@@ -1,8 +1,3 @@
-Tentu, ini dia format `README.md` yang sudah dirapikan dengan struktur Markdown yang profesional, bersih, dan mudah dibaca (scannable) di GitHub.
-
-Kamu bisa langsung menyalin kode di bawah ini:
-
-```markdown
 # 🔋 API Charger Darurat
 
 ![CI Status](https://img.shields.io/github/actions/workflow/status/nikitaptrii/api-charger-darurat/ci.yml?label=CI%20Testing)
