@@ -26,8 +26,19 @@ API ini dibangun menggunakan **Node.js** dan **Express**, dijalankan dalam *cont
 
 ### Endpoint List
 
+
+| Method | Endpoint | Deskripsi |
+| :--- | :--- | :--- |
+| `GET` | `/` | Menampilkan informasi status API |
+| `GET` | `/chargers` | Mengambil semua data peminjaman charger |
+| `GET` | `/chargers/:id` | Mengambil data charger spesifik berdasarkan ID |
+| `POST` | `/chargers` | Menambahkan data peminjaman charger baru |
+| `PUT` | `/chargers/:id` | Mengupdate data charger berdasarkan ID |
+| `DELETE` | `/chargers/:id` | Menghapus data charger berdasarkan ID |
+
 #### `GET /`
 Menampilkan informasi status API.
+
 **Response:**
 ```json
 {
@@ -37,6 +48,7 @@ Menampilkan informasi status API.
 
 #### `GET /chargers`
 Mengambil semua data peminjaman charger.
+
 **Response:**
 ```json
 {
@@ -56,6 +68,7 @@ Mengambil semua data peminjaman charger.
 
 #### `GET /chargers/:id`
 Mengambil data charger spesifik berdasarkan ID.
+
 **Response Success:**
 ```json
 {
@@ -80,6 +93,7 @@ Mengambil data charger spesifik berdasarkan ID.
 
 #### `POST /chargers`
 Menambahkan data peminjaman charger baru.
+
 **Request Body:**
 ```json
 {
@@ -100,6 +114,7 @@ Menambahkan data peminjaman charger baru.
 
 #### `PUT /chargers/:id`
 Mengupdate data charger berdasarkan ID.
+
 **Response:**
 ```json
 {
@@ -110,6 +125,7 @@ Mengupdate data charger berdasarkan ID.
 
 #### `DELETE /chargers/:id`
 Menghapus data charger berdasarkan ID.
+
 **Response:**
 ```json
 {
